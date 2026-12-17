@@ -128,8 +128,6 @@ This experience has been particularly valuable because it puts software engineer
 
 # 🧠 DataViva AI
 
-> **Internal DataViva project — currently under development**
-
 As part of my work at DataViva, I'm also developing an experimental AI system focused specifically on the platform's data ecosystem.
 
 The goal is not simply to build a generic chatbot, but to create a specialized **AI harness for interacting with and understanding Cedeplar / DataViva datasets**.
@@ -137,6 +135,7 @@ The goal is not simply to build a generic chatbot, but to create a specialized *
 The project explores a workflow where an LLM can combine:
 
 - Retrieval over documentation and dataset metadata
+- Vectorial Database
 - Data-oriented tools
 - Structured access to datasets
 - Context about data sources and methodology
@@ -146,9 +145,6 @@ The project explores a workflow where an LLM can combine:
 The idea is to allow users to ask questions about the available datasets in natural language while maintaining explicit context about **where the information came from, what the dataset represents and how the answer was produced**.
 
 The project is being developed as an internal DataViva initiative and will receive its own repository / documentation once it reaches a stable stage.
-
-**Focus:**  
-`RAG` · `LLM Applications` · `Data Retrieval` · `Tool Use` · `Evaluation` · `Data Understanding`
 
 > 🚧 **Currently in development**
 
@@ -171,19 +167,6 @@ The application covers fleet management workflows, business rules and data manag
 
 ---
 
-### 🏫 Eduka
-
-A multitenant SaaS developed for a **real client**, focused on enrollment and financial management for small educational institutions.
-
-The project involves real-world domain modeling, business rules, tenant isolation and production-oriented development.
-
-The system is being developed with a continuous delivery approach, with the application evolving through successive releases.
-
-**Stack:**  
-`Java` · `Spring Boot` · `PostgreSQL` · `React` · `Docker` · `Supabase` · `Supabase Edge Functions` · `n8n`
-
----
-
 ### 🔎 Obra Prima
 
 Platform for exploring and visualizing public data related to government construction projects.
@@ -196,6 +179,16 @@ The project explores data visualization, backend services, persistence and conta
 `TypeScript` · `Node.js` · `MongoDB` · `Docker`
 
 🌐 https://projeto-obra-prima.onrender.com
+---
+
+### 🏫 Eduka
+
+A multitenant SaaS developed for a **real client**, focused on enrollment and financial management for small educational institutions.
+
+The project involves real-world domain modeling, business rules, tenant isolation and production-oriented development.
+
+**Stack:**  
+`Java` · `Spring Boot` · `PostgreSQL` · `React` · `Docker` · `Supabase` · `Supabase Edge Functions` · `n8n`
 
 ---
 
