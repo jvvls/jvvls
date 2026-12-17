@@ -1,5 +1,5 @@
 
-# 👋 Hey, I'm João Victor!
+# Hey, I'm João Victor!
 
 I'm a Software Engineering student at **PUC Minas** and a developer interested in understanding how software systems are designed, built and scaled.
 
